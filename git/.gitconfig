@@ -60,3 +60,11 @@
 	gpgsign = true
 [gpg "ssh"]
 	allowedSignersFile = /Users/h.imbert/.config/git/allowed_signers
+[credential "https://github.com"]
+	helper = 
+	helper = !/opt/homebrew/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/opt/homebrew/bin/gh auth git-credential
+[includeIf "gitdir:~/Projects/"]
+	path = ~/dotfiles/git/.gitconfig-hiam

@@ -1,0 +1,3 @@
+[user]
+	email = hi@hiam.dev
+	signingkey = /Users/h.imbert/.ssh/id_ed25519_hiam.pub
